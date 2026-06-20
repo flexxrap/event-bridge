@@ -17,7 +17,6 @@ def _save_event(event_type: str, payload: dict) -> None:
 
     from sqlalchemy import text
 
-    from app.config import settings as s
     from app.database import async_session
 
     async def _insert():
